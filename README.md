@@ -80,6 +80,10 @@
 - [MX Player](https://sites.google.com/site/mxvpen/) -  强大的本地视频播放器，支持包括AC-3在内的几乎所有音频格式，强力的硬件加速和多种字幕支持。[![Google Play][play]](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
 - [VLC](https://www.videolan.org/vlc/) - 开源免费的跨平台多媒体播放器，支持多种媒体格式例如光盘、设备以及网络串流协议等。 [![Google Play][play]](https://play.google.com/store/apps/details?id=org.videolan.vlc) [![Open Soource Software][OSS Icon]](https://github.com/videolan/vlc-android)
 
+### 聊天客户端
+
+- [yoio](https://yoio.is-a.bot) - 巴西开源 Android 聊天机器人（MIT 许可证），无 AI、无语言模型，通过对话学习，基于 YIO-3 引擎。 [![Open-Source Software][OSS Icon]](https://github.com/bitchballout/yoio-bot)
+
 ## 许可证
 
 [![Creative Commons License](http://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
